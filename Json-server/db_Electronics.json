@@ -1,0 +1,37 @@
+{
+			"Electronics"   :  
+			[
+				{
+						"id" :  1,
+						"productName" :  "Black 32 inch EYE Plus EYE-32W627BT Smart LED TV, IPS",
+						"category" : " Smart LED TV",
+						"description" :  "This is the latest album......",
+						"unitPrice"  :    14000,
+						"ElectronicImage" : "https://www.indiamart.com/proddetail/32-inch-eye-plus-eye-32w627bt-smart-led-tv-2850218900191.html"
+				},
+
+                               
+				{
+						"id" :  2,
+						"productName" :  "Wall Mount Led Tv 24 Inch",
+						"category" : "  LED TV",
+						"description" :  "This is the latest album......",
+						"unitPrice"  :    5100,
+						"ElectronicImage" : "https://dir.indiamart.com/delhi/led-television.html"
+				},
+                                {
+						"id" :  3,
+						"productName" :  "Silver Metal Led Smart Mirror, For Home",
+						"category" : "  Mirror TV",
+						"description" :  "This is the latest album......",
+						"unitPrice"  :    80000,
+						"ElectronicImage" : "https://dir.indiamart.com/delhi/mirror-tv.html"
+				}
+
+
+
+			],			
+			"cart"				: [],
+			"orders"		:		[],
+			"users"		:		[]
+		}
